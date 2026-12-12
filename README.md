@@ -1,2 +1,2 @@
-# My first repositorie <3
+# My first repository <3
 Hello World !
